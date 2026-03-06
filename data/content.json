@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "badge": "⭐ Mais de 25 anos de experiência",
+    "title": "HOME STAR ✨",
+    "subtitle": "PINTURA & DECORAÇÃO",
+    "description": "Transforme sua casa, apartamento ou empresa com acabamento premium e prazo garantido.",
+    "primaryCta": "SOLICITAR ORÇAMENTO",
+    "secondaryCta": "Saiba mais"
+  },
+  "about": {
+    "tag": "QUEM SOMOS",
+    "title": "Conheça a Home Star",
+    "text": "A Home Star nasceu para elevar o padrão da pintura em Fortaleza. Antônio atua pessoalmente em cada projeto, com técnica certificada e foco total no acabamento.",
+    "highlights": ["25+ anos de experiência", "65+ certificações AkzoNobel", "1000+ clientes atendidos", "Atendimento em todo o Ceará"]
+  },
+  "services": [
+    {"title": "Pintura Residencial", "description": "Pintura interna e externa com acabamento impecável."},
+    {"title": "Pintura Predial", "description": "Serviços completos para condomínios, fachadas e áreas comuns."},
+    {"title": "Pintura Decorativa", "description": "Texturas, efeitos especiais e personalização de ambientes."},
+    {"title": "Impermeabilização", "description": "Proteção para lajes, caixas d'água e superfícies expostas."},
+    {"title": "Manutenção e Reparos", "description": "Pedreiro, eletricista, encanador, gesseiro e muito mais."},
+    {"title": "Preparação de Superfícies", "description": "Correções, emassamento e tratamento técnico de paredes."}
+  ],
+  "portfolio": [
+    {"title": "Sala moderna", "category": "Residencial", "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb3?auto=format&fit=crop&w=1000&q=80"},
+    {"title": "Fachada empresarial", "category": "Predial", "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80"},
+    {"title": "Corredor corporativo", "category": "Comercial", "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=80"},
+    {"title": "Lobby de hotel", "category": "Comercial", "image": "https://images.unsplash.com/photo-1617104551722-3b2d51366485?auto=format&fit=crop&w=1000&q=80"},
+    {"title": "Casa contemporânea", "category": "Residencial", "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1000&q=80"},
+    {"title": "Parede artística", "category": "Decorativo", "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1000&q=80"}
+  ],
+  "testimonials": [
+    {"name": "Samila Alves", "location": "Fortaleza, CE", "text": "Profissional de confiança, técnico e detalhista. Recomendo!"},
+    {"name": "Marcos Henrique", "location": "Fortaleza, CE", "text": "Acabamento perfeito e atendimento excelente do início ao fim."},
+    {"name": "Ana Oliveira", "location": "Fortaleza, CE", "text": "Equipe ágil, organizada e com ótimo custo-benefício."}
+  ]
+}

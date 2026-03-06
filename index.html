@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Star | Pintura & Decoração</title>
+    <meta name="description" content="CMS gerenciável para Home Star Pintura & Decoração" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#inicio" class="brand"><span class="logo">H</span> HOME STAR</a>
+      <button id="menu-toggle" class="menu-toggle">☰</button>
+      <nav id="menu" class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato" class="btn mini">Orçamento</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+          <span class="pill" data-cms="hero.badge"></span>
+          <h1 data-cms="hero.title"></h1>
+          <h2 data-cms="hero.subtitle"></h2>
+          <p data-cms="hero.description"></p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn" data-cms="hero.primaryCta"></a>
+            <a href="#sobre" class="btn outline" data-cms="hero.secondaryCta"></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section container">
+        <span class="tag" data-cms="about.tag"></span>
+        <h3 data-cms="about.title"></h3>
+        <p data-cms="about.text"></p>
+        <ul id="about-highlights" class="highlights"></ul>
+      </section>
+
+      <section id="servicos" class="section alt">
+        <div class="container">
+          <span class="tag">NOSSOS SERVIÇOS</span>
+          <h3>Soluções Completas</h3>
+          <div id="services-grid" class="grid"></div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section container">
+        <span class="tag">PORTFÓLIO</span>
+        <h3>Nossos Trabalhos</h3>
+        <div id="portfolio-filters" class="filters"></div>
+        <div id="portfolio-grid" class="grid portfolio"></div>
+      </section>
+
+      <section id="depoimentos" class="section alt">
+        <div class="container">
+          <span class="tag">AVALIAÇÕES</span>
+          <h3>Clientes satisfeitos</h3>
+          <article class="testimonial-card">
+            <p id="testimonial-text"></p>
+            <strong id="testimonial-name"></strong>
+            <small id="testimonial-location"></small>
+          </article>
+          <div class="controls">
+            <button id="prev-testimonial">‹</button>
+            <button id="next-testimonial">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section container">
+        <span class="tag">CONTATO</span>
+        <h3>Solicite seu orçamento</h3>
+        <form id="contact-form" class="form">
+          <input name="nome" placeholder="Nome" required />
+          <input name="telefone" placeholder="WhatsApp" required />
+          <textarea name="mensagem" placeholder="Conte seu projeto" required></textarea>
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+        <p id="form-feedback"></p>
+      </section>
+    </main>
+
+    <button id="cms-toggle" class="cms-toggle">✎ Editar CMS</button>
+    <aside id="cms-panel" class="cms-panel">
+      <h4>CMS rápido</h4>
+      <label>Título Hero<input id="cms-hero.title" /></label>
+      <label>Subtítulo Hero<input id="cms-hero.subtitle" /></label>
+      <label>Texto Sobre<textarea id="cms-about.text" rows="5"></textarea></label>
+      <div class="actions">
+        <button id="cms-save" class="btn mini">Salvar</button>
+        <button id="cms-reset" class="btn mini outline">Resetar</button>
+      </div>
+    </aside>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
