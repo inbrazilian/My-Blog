@@ -1,0 +1,73 @@
+{
+  "source": "data/manuscript.pdf",
+  "total_pages": 684,
+  "segments": [
+    {
+      "book_number": 1,
+      "title": "L'Énigme de la Forêt",
+      "page_start": 1,
+      "page_end": 86,
+      "pages": 86
+    },
+    {
+      "book_number": 2,
+      "title": "Le Mystère de NightGlen",
+      "page_start": 87,
+      "page_end": 172,
+      "pages": 86
+    },
+    {
+      "book_number": 3,
+      "title": "La Fontaine des Souhaits",
+      "page_start": 173,
+      "page_end": 258,
+      "pages": 86
+    },
+    {
+      "book_number": 4,
+      "title": "Les Héritiers de Demain",
+      "page_start": 259,
+      "page_end": 344,
+      "pages": 86
+    },
+    {
+      "book_number": 5,
+      "title": "La Ville Fantôme",
+      "page_start": 345,
+      "page_end": 429,
+      "pages": 85
+    },
+    {
+      "book_number": 6,
+      "title": "Les Quatre Royaumes",
+      "page_start": 430,
+      "page_end": 514,
+      "pages": 85
+    },
+    {
+      "book_number": 7,
+      "title": "Le Dernier Combat",
+      "page_start": 515,
+      "page_end": 599,
+      "pages": 85
+    },
+    {
+      "book_number": 8,
+      "title": "La Bataille Finale",
+      "page_start": 600,
+      "page_end": 684,
+      "pages": 85
+    }
+  ],
+  "sample_pages": {
+    "1": "1",
+    "2": "THE  WITCH  OF  \nSHADOWTHORN\n \nBem-vindo  à  \nNightGlen!\n \nAntonio  Carlos  Pinto  \n“Quando  se  quer  assistir  uma  história,  \nlê-se\n \num\n \nlivro.\n \nQuando\n \nse\n \nquer\n \nvivê-la,\n \nlê-se\n \na\n \nLenda\n \nde\n \nElia\n \nde\n \nGareth.”\n \n2",
+    "11": "A  coisa  estranha  dentro  de  mim  não  pede  mais  \nlicença.\n \nEla\n \nsimplesmente\n \nexiste.\n \nE  talvez  seja  hora  de  eu  existir  de  verdade  \ntambém.\n \n   \n11",
+    "101": "momento  em  que  o  chão  se  abrirá  sob  seus  \npés.\n \nA  casa  inteira  prende  o  ar.  \nE  então—  \nMarcus  sorri.  \n—  Estou  só  brincando,  homem!  \nA  voz  dele  explode  pelo  espaço  como  um  \ntrovão\n \ninesperado,\n \nrachando\n \na\n \nrigidez\n \nno\n \nar.\n \nTudo  se  despedaça.  \nO  medo,  a  espera,  o  que  poderia  ter  sido.  \nMamãe  solta  um  suspiro.  Tia  Elizabeth  ri,  \ncurta,\n \nnervosa.\n \nGareth\n \npisca,\n \ntentando\n \nentender\n \nse\n \nainda\n \nestá\n \nem\n \nperigo\n \nou\n \nse\n \no\n \nper",
+    "201": "se  perguntava  se  devia  descer  ou  permanecer  \ndentro\n \nda\n \ncarruagem.\n \nAlgo\n \nparecia\n \nchamá-la\n \npara\n \nfora,\n \ncomo\n \nse\n \nas\n \npróprias\n \nsombras\n \nestivessem\n \ntentando\n \nengoli-la.\n  Finalmente,  decidiu  descer,  com  a  luz  fraca  da  \nlua\n \nrefletindo\n \nno\n \nrio\n \nNightGlen.\n \nO\n \nfrio\n \ndo\n \nvento\n \nfazia\n \nseu\n \ncoração\n \nacelerar,\n \ne\n \nela\n \nsentia\n \numa\n \nmistura\n \nde\n \nmedo\n \ne\n \nfascínio\n \nao\n \nolhar\n \npara\n \nos\n \nportões\n \nda\n \ncidade.\n \nHavia\n \nalgo\n \nmisterioso\n \nna\n ",
+    "301": "de  Elia  e  explicando  que  se  tratava  de  uma  \nvariedade\n \nmágica\n \ncultivada\n \napenas\n \nnaquela\n \nregião,\n \ncapaz\n \nde\n \nampliar\n \na\n \npercepção\n \nde\n \nquem\n \na\n \nbebia.\n \nHesitante,\n \nElia\n \nlevou\n \na\n \nxícara\n \naos\n \nlábios,\n \nsentindo\n \no\n \naroma\n \nforte\n \ne\n \nherbáceo.\n  \"Não  tenha  medo,  minha  querida.  É  \ncompletamente\n \ninofensivo,\n \neu\n \nprometo.\n \nIsso\n \nsó\n \no\n \najudará\n \na\n \nver\n \nalém\n \ndas\n \naparências.\"\n  Elia  assentiu  e  tomou  um  gole  hesitante.  \nImediatamente,\n \n",
+    "401": "Nesse  momento,  Darius  decidiu  que  era  hora  \nde\n \nse\n \nrevelar.\n \nCom\n \num\n \nmovimento\n \nrepentino,\n \nele\n \napareceu\n \nna\n \nporta,\n \ninterrompendo\n \no\n \nsilêncio\n \nque\n \nse\n \nseguiu\n \nà\n \nhistória.\n  \"Você  realmente  acredita  que  essas  histórias  \npodem\n \nnos\n \npreparar\n \npara\n \no\n \nque\n \nestá\n \npor\n \nvir?\"\n \nele\n \nperguntou,\n \na\n \nintensidade\n \nde\n \nseus\n \nolhos\n \nazuis\n \nclara\n \ncomo\n \na\n \nluz\n \nda\n \nlua.\n  Adelaide  virou-se,  surpresa,  mas  ao  mesmo  \ntempo\n \ncom\n \num\n \nar\n \nde\n ",
+    "501": "Darius  olhou  para  os  documentos,  para  os  \nsímbolos\n \nnas\n \nparedes,\n \ne\n \ndepois\n \npara\n \nSabrina.\n \nSabia\n \nque\n \nsua\n \ndecisão\n \nnão\n \napenas\n \nselaria\n \nseu\n \ndestino,\n \nmas\n \no\n \nde\n \ntodos\n \nos\n \nShadowthorn,\n \nde\n \nLorde\n \nDamus\n \ne,\n \nmais\n \nimportante,\n \nde\n \nElia.\n  Com  um  suspiro  profundo,  preparou-se  para  \nfazer\n \nsua\n \nescolha.\n \n\"Sabrina,\"\n \nfalou\n \ncom\n \nfirmeza,\n \n\"eu\n \nescolho\n \nproteger\n \nElia\n \ne\n \nos\n \nShadowthorn,\n \ncuste\n \no\n \nque\n \ncustar.\"\n  Sabrina  assentiu ",
+    "601": "dois  olhos  vermelhos  brilhantes  a  fitaram  das  \nprofundezas\n \ndo\n \ncapuz.\n \nUm\n \narrepio\n \npercorreu\n \nsua\n \nespinha,\n \ne\n \nteve\n \na\n \nsúbita\n \ne\n \ndesconcertante\n \nsensação\n \nde\n \njá\n \nter\n \nvisto\n \naquele\n \nser\n \nantes,\n \ntalvez\n \nnos\n \nrecônditos\n \nde\n \nseus\n \nsonhos\n \nmais\n \nsombrios.\n  A  voz  que  respondeu  era  como  o  som  de  \nrochas\n \nsendo\n \ntrituradas,\n \ncavernosa\n \ne\n \nimpregnada\n \nde\n \numa\n \nmalevolência\n \nancestral:\n \n\"Estou\n \napenas\n \nretomando\n \no\n \nque\n \nme\n \npertence\n "
+  }
+}
